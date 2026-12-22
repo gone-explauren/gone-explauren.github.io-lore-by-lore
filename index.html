@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Poetry</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section class="splash">
+    <button
+      id="theme-toggle"
+      class="theme-toggle splash-toggle"
+      type="button"
+      title="Toggle theme"
+      aria-label="Toggle theme"
+    >
+      <svg
+        xmlns="http://w3.org"
+        aria-hidden="true"
+        width="1.75em"
+        height="1.75em"
+        fill="currentColor"
+        stroke-linecap="round"
+        class="theme-toggle__half-sun"
+        viewBox="0 0 32 32"
+      >
+        <clipPath id="theme-toggle__half-sun__cutout">
+          <path d="M0 0h32v32h-32zm16 7a9 9 0 100 18 9 9 0 000-18z" />
+        </clipPath>
+        <g clip-path="url(#theme-toggle__half-sun__cutout)">
+          <circle cx="16" cy="16" r="5" />
+          <path d="M16 3v3m0 20v3M3 16h3m20 0h3M6.8 6.8l2.1 2.1m14.2 14.2l2.1 2.1M25.2 6.8l-2.1 2.1M8.9 23.1l-2.1 2.1" />
+        </g>
+        <path d="M16 7a9 9 0 000 18V7z" />
+      </svg>
+    </button>
+
+    <div class="splash-content">
+      <h1>Collected Poems</h1>
+      <p>Lore by Lore</p>
+
+      <div class="dropdown">
+        <button id="menu-btn" class="enter-link" type="button">Explore &#9662;</button>
+        <div id="dropdown-menu" class="dropdown-menu">
+          <a href="#poems">Poems</a>
+          <a href="#collections">Collections</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section id="poems" class="page-section">
+      <div id="poem-container"></div>
+    </section>
+
+    <section id="collections" class="page-section">
+      <h2>Collections</h2>
+      <p>Poems by Laurel Quinn can be found in <i>Mantis vol.23</i>, 2025.</p>
+    </section>
+
+    <section id="about" class="page-section">
+      <h2>About</h2>
+      <div class="about-layout">
+        <img src="assets/me.jpeg" alt="Author portrait" class="author-photo">
+        <div class="about-text">
+          <p>Laurel (Lore) Quinn is an emerging poet and aspiring cryptid based in Seattle, Washington.
+          <br>They are the vocalist and lyricist for the up-and-coming grunge/punk project, Tax the Witch.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="page-section">
+      <h2>Contact</h2>
+      <p>Reach out to Laurel on Instagram, @gone.explauren. 
+      <br>Follow @taxthewitch for their musical side project.</p>
+    </section>
+  </main>
+
+  <script src="poems.js"></script>
+</body>
+</html>
